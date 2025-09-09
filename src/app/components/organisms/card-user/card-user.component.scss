@@ -1,0 +1,117 @@
+.card_user-container {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  grid-template-rows: 1fr;
+  padding: 1em 2.8em 1em;
+  position: relative;
+
+  /* SHARE OPTION */
+  &[status="no-show-share"] > .share_options-container {
+    display: none;
+  }
+}
+
+.avatar-component,
+.action-section {
+  align-self: center;
+}
+
+.avatar-component {
+  justify-content: left;
+}
+
+.share-text {
+  align-self: center;
+}
+
+.user-profile {
+  display: flex;
+  flex-direction: column;
+}
+
+.name-component {
+  text-transform: capitalize;
+}
+
+.btn-component {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.icon-component {
+  display: flex;
+  justify-content: center;
+}
+
+/* SHARE COMPONENT */
+.share_options-container {
+  position: absolute;
+  background-color: var(--color-very-dark-grayish-blue);
+  width: 100%;
+  height: 100%;
+}
+
+@media screen and (min-width: 1440px) {
+  .share_options-container {
+    bottom: 100%;
+    background-color: transparent;
+
+    .btn-component {
+      display: none;
+    }
+  }
+}
+
+.share_options-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  height: 100%;
+  padding: 1em 2.8em 1em;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: 1440px) {
+  .share_options-content {
+    grid-template-columns: 8fr 10fr;
+    background-color: var(--color-very-dark-grayish-blue);
+    width: 60%;
+    padding: 1em;
+    height: 80%;
+    position: absolute;
+    left: 60%;
+    top: 10%;
+    border-radius: 8px;
+  }
+}
+
+.share_text-component {
+  align-self: center;
+}
+
+.icon-share {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 1.5em;
+  gap: 0.5em;
+  color: var(--color-light-grayish-blue);
+  margin-left: 0.5em;
+}
+
+.rhombus-shape {
+  height: 1.25em;
+  width: 1.25em;
+  background-color: var(--color-very-dark-grayish-blue);
+  position: absolute;
+  top: 80%;
+  left: 86%;
+  rotate: 45deg;
+  display: none;
+}
+
+@media screen and (min-width: 1440px) {
+  .rhombus-shape {
+    display: block;
+  }
+}

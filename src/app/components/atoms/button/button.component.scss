@@ -1,0 +1,39 @@
+.btn-container {
+  width: fit-content;
+  height: fit-content;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+
+  --circle-icon-size: 1.2em;
+  --circle-size: 1.75em;
+
+  &:not(:disabled):hover {
+    cursor: pointer;
+  }
+
+  &[type="circle_1"] {
+    border-radius: 50%;
+    height: var(--circle-size);
+    width: var(--circle-size);
+    font-size: var(--circle-icon-size);
+    color: var(--color-desaturated-dark-blue);
+    background-color: var(--color-light-grayish-blue);
+  }
+
+  &[type="circle_2"] {
+    border-radius: 50%;
+    height: var(--circle-size);
+    width: var(--circle-size);
+    font-size: var(--circle-icon-size);
+
+    color: var(--color-light-grayish-blue);
+    background-color: var(--color-grayish-blue);
+  }
+
+  @media screen and (min-width: 1440px) {
+    &[type="circle_2"] {
+      background-color: var(--color-desaturated-dark-blue);
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<div class="home-container">
+  <app-card *ngIf="profilePreview" class="card-component">
+    <app-picture
+      [imgSrc]="profilePreview.picture"
+      class="picture-component"
+    ></app-picture>
+
+    <div class="preview-content">
+      <app-title class="title-component">
+        {{ profilePreview.title }}
+      </app-title>
+
+      <app-describe class="describe-component">
+        {{ profilePreview.description }}
+      </app-describe>
+    </div>
+
+    <app-card-user
+      [avatar]="profilePreview.avatar"
+      [name]="profilePreview.name"
+      [createdAt]="profilePreview.createdAt"
+      class="card_user-component"
+    ></app-card-user>
+  </app-card>
+</div>

@@ -1,0 +1,13 @@
+.text-container {
+  color: var(--color-grayish-blue);
+
+  &[type="strong"] {
+    color: var(--color-very-dark-grayish-blue);
+    font-weight: 700;
+  }
+
+  &[type="upper-case"] {
+    text-transform: uppercase;
+    letter-spacing: 0.5em;
+  }
+}

@@ -1,0 +1,14 @@
+.card-container {
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+@media screen and (min-width: 1440px) {
+  .card-container {
+    display: grid;
+    grid-template-areas: "img data" "img share";
+    grid-template-columns: 7fr 11fr;
+    overflow: visible;
+  }
+}

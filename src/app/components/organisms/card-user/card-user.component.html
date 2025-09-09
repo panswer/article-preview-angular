@@ -1,0 +1,43 @@
+<div class="card_user-container" [attr.status]="status">
+  <app-avatar [imgSrc]="avatar" class="avatar-component"></app-avatar>
+
+  <div class="user-profile">
+    <app-text [type]="textNameType" class="name-component">
+      {{ name }}
+    </app-text>
+    <app-text [type]="textCreatedAtType">
+      {{ createdAt }}
+    </app-text>
+  </div>
+
+  <app-button
+    [type]="shareBtnType"
+    class="btn-component"
+    (clickEvent)="showShareOptions()"
+  >
+    <app-icon [icon]="icons.share" class="icon-component"></app-icon>
+  </app-button>
+
+  <div class="share_options-container">
+    <div class="share_options-content">
+      <app-text [type]="textUpperCase" class="share_text-component"
+        >share</app-text
+      >
+
+      <div class="icon-share">
+        <app-icon [icon]="icons.facebook"></app-icon>
+        <app-icon [icon]="icons.twitter"></app-icon>
+        <app-icon [icon]="icons.pinterest"></app-icon>
+      </div>
+
+      <app-button
+        [type]="shareBtn.type2"
+        class="btn-component"
+        (clickEvent)="showShareOptions()"
+      >
+        <app-icon [icon]="icons.share" class="icon-component"></app-icon>
+      </app-button>
+    </div>
+    <div class="rhombus-shape"></div>
+  </div>
+</div>
